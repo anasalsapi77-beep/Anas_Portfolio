@@ -1,52 +1,66 @@
-# Anas Al Sapi
+# ANAS AL SAPI
 
 **Software Engineering Student | Web & Full-Stack Development**  
-Cyberjaya, Malaysia · [alsapianas@gmail.com](mailto:alsapianas@gmail.com) · [GitHub](https://github.com/anasalsapi77-beep) · [Portfolio](https://anasalsapi77-beep.github.io/Anas_Portfolio/)
+Cyberjaya, Malaysia | alsapianas@gmail.com  
+GitHub: https://github.com/anasalsapi77-beep  
+Portfolio: https://anasalsapi77-beep.github.io/Anas_Portfolio/  
+Open to software development internships, remote opportunities, and junior roles.
 
-**Availability:** Open to remote opportunities, internships and junior developer roles.
+## Professional Summary
 
-## Professional Profile
-
-First-year Software Engineering student at City University Malaysia with an AI focus, building practical web and full-stack applications. Hands-on project work spans responsive front ends, Python and Node.js back ends, REST-style APIs, relational databases, authentication and application security. Interested in remote or hybrid internships and junior opportunities where I can contribute, learn and grow with a development team.
+First-year Software Engineering student at City University Malaysia (AI focus) building practical web and full-stack applications. Project work spans React and TypeScript interfaces, Node.js and Express APIs, Python applications, relational databases, authentication, role-based access control, and secure application workflows. Familiar with GitHub Actions, Docker Compose, automated testing, and responsive interface development. Seeking software development internships and entry-level opportunities.
 
 ## Technical Skills
 
-- **Languages & web:** JavaScript (vanilla), Python, SQL, HTML5, CSS3
-- **Backend & APIs:** Node.js, Express 5, REST API endpoints, CRUD operations, authentication flows, JSON health endpoints, CSV export
-- **Databases:** MySQL 8.4, SQLite, relational schemas, SQL queries
-- **Security:** bcrypt password hashing, JWT with HttpOnly cookies, Helmet security headers, login rate limiting, input validation, CSRF protection, PBKDF2-HMAC-SHA256, session rotation, role-based access control
-- **Tools & delivery:** Git, GitHub, GitHub Actions, Docker, Docker Compose, YAML, PowerShell, Windows Batch, unit and HTTP testing
-- **UI & implementation:** Responsive web design, mobile navigation, Arabic RTL and English LTR interfaces, accessibility-minded interactions, reduced-motion support
+- **Programming & Web:** JavaScript (ES6+), TypeScript, Python, SQL, HTML5, CSS3
+- **Frontend:** React 19, React Router, Vite, responsive web design, Arabic RTL and English LTR interfaces
+- **Backend & APIs:** Node.js, Express 5, REST APIs, CRUD workflows, Supabase Edge Functions (Deno)
+- **Databases & Platform:** PostgreSQL, MySQL 8.4, SQLite, relational schemas, Supabase Auth, Row Level Security (RLS), SQL RPCs
+- **Security:** Authentication and authorization, bcrypt, JWT with HttpOnly cookies, Helmet, rate limiting, input validation, CSRF protection, PBKDF2-HMAC-SHA256, session rotation
+- **Tools, Testing & Delivery:** Git, GitHub, GitHub Actions, Docker, Docker Compose, PowerShell, Windows Batch, YAML, Oxlint, Node.js test runner, TypeScript build, Deno type-checking
+- **Integrations:** Stripe Connect checkout and webhook implementation (test mode); transactional email outbox and Resend integration source
 
 ## Selected Projects
 
-### [WARAQ Library Studio](https://github.com/anasalsapi77-beep/Waraq-Library-Studio)
-**Python · SQLite · HTML · CSS · JavaScript**
+### Evently | Event Discovery & Ticket Booking Platform
 
-Built an Arabic-first, RTL library management web app with manager/member workspaces, searchable catalogue, member accounts, borrowing and returns, due-date tracking and account settings. Implemented authentication and security controls, SQLite persistence, a health endpoint and automated service/HTTP tests. Local application; no public production demo.
+**Technologies:** React 19, TypeScript, Supabase, PostgreSQL, Stripe Connect, Deno  
+[Repository](https://github.com/anasalsapi77-beep/Evently) | [Static preview](https://evently.anasalsapi77.workers.dev)
 
-### [ApplyTrail - Job Application Tracker](https://github.com/anasalsapi77-beep/ApplyTrail-Complete)
-**Node.js · Express 5 · MySQL · Docker · Docker Compose**
+- Built an event discovery and ticket-booking platform with attendee and organizer workflows, event management, profiles, and bookings.
+- Implemented Supabase Auth, PostgreSQL, Row Level Security, SQL RPCs, and server-side Edge Function source.
+- Developed Stripe Connect checkout, signed webhook handling, and payment/refund ledgers. One local test-mode checkout was confirmed after a manual Stripe CLI webhook replay; automatic delivery and production payments remain unverified.
+- The public preview is static sample data; hosted booking and payment services are not deployed.
 
-Developed a full-stack tracker with registration/login, dashboard, application pipeline, reminders, activity history and CSV export. Implemented REST API routes for authentication and application/reminder CRUD, with bcrypt, JWT HttpOnly cookies, Helmet, rate limiting and input validation. Local Docker Compose setup; not a publicly hosted production service.
+### ApplyTrail | Job Application Tracker
 
-### [TechStore - Responsive Storefront](https://github.com/anasalsapi77-beep/TechStore) · [Live demo](https://anasalsapi77-beep.github.io/TechStore/)
-**HTML5 · CSS3 · JavaScript**
+**Technologies:** Node.js, Express 5, MySQL 8.4, Docker Compose, JavaScript  
+[Repository](https://github.com/anasalsapi77-beep/ApplyTrail-Complete)
 
-Created a multi-page storefront demo with product catalogue/details, search, category filters, sorting, cart and wishlist. Uses browser storage for demo state and includes a front-end-only checkout; it does not process real payments or use a backend.
+- Built a local full-stack tracker for job applications, hiring stages, reminders, activity history, and CSV exports.
+- Implemented authentication, application/reminder CRUD APIs, dashboard summaries, and per-user data scoping with Node.js, Express 5, MySQL, and Docker Compose.
+- Applied bcrypt, JWT HttpOnly cookies, Helmet, login rate limiting, and input validation. It is a local project, not a public production service.
 
-### [Evently](https://github.com/anasalsapi77-beep/Evently) · [Live preview](https://evently.anasalsapi77.workers.dev)
-**React 19 · TypeScript · Supabase · PostgreSQL · Stripe Connect**
+### WARAQ Library Studio | Library Management Application
 
-Built an event discovery and ticket-booking application with attendee and organizer workflows, PostgreSQL schema and Row Level Security, trusted RPCs, and Supabase Edge Function source. Added Stripe Connect checkout and signed webhook-processing architecture. One local Stripe test-mode checkout was confirmed after a manual Stripe CLI resend of its webhook event. The public preview is sample-data-only; the hosted backend and production booking/payment flow are not deployed or verified.
+**Technologies:** Python 3, SQLite, HTML, CSS, JavaScript  
+[Repository](https://github.com/anasalsapi77-beep/Waraq-Library-Studio)
+
+- Built an Arabic-first, right-to-left library manager with separate manager and member workspaces, searchable catalogue, accounts, borrowing, returns, and due-date tracking.
+- Used Python standard-library services and SQLite; implemented PBKDF2-HMAC-SHA256 password storage, CSRF protection, session rotation, role checks, login throttling, a health endpoint, and unit/HTTP tests. Designed for local use.
+
+### TechStore | Responsive E-commerce Storefront Demo
+
+**Technologies:** HTML5, CSS3, JavaScript  
+[Repository](https://github.com/anasalsapi77-beep/TechStore) | [Live demo](https://anasalsapi77-beep.github.io/TechStore/)
+
+- Created a responsive multi-page storefront with product catalogue/details, search, category filters, sorting, cart, and wishlist.
+- Uses browser storage for demo state; checkout is front-end only, with no backend or real payment processing.
 
 ## Education
 
-**City University Malaysia** — Software Engineering (AI focus), Year 1
+City University Malaysia | Software Engineering (AI focus), Year 1
 
 ## Languages
 
-- Arabic — Native
-- English — Good working proficiency
-
-*Project information reflects the public repositories. The CV lists hands-on project technologies and does not claim professional employment, certifications, external API integrations or production deployment for local applications.*
+Arabic - Native | English - Good working proficiency
