@@ -35,10 +35,10 @@ Developed a full-stack tracker with registration/login, dashboard, application p
 
 Created a multi-page storefront demo with product catalogue/details, search, category filters, sorting, cart and wishlist. Uses browser storage for demo state and includes a front-end-only checkout; it does not process real payments or use a backend.
 
-### [Personal Portfolio](https://github.com/anasalsapi77-beep/Anas_Portfolio) · [Live site](https://anasalsapi77-beep.github.io/Anas_Portfolio/)
-**HTML5 · CSS3 · JavaScript · GitHub Pages**
+### [Evently](https://github.com/anasalsapi77-beep/Evently) · [Live preview](https://evently.anasalsapi77.workers.dev)
+**React 19 · TypeScript · Supabase · PostgreSQL · Stripe Connect**
 
-Built and published a responsive portfolio with project links, mobile navigation, scroll interactions and reduced-motion support.
+Built an event discovery and ticket-booking application with attendee and organizer workflows, PostgreSQL schema and Row Level Security, trusted RPCs, and Supabase Edge Function source. Added Stripe Connect checkout and signed webhook-processing architecture. One local Stripe test-mode checkout was confirmed after a manual Stripe CLI resend of its webhook event. The public preview is sample-data-only; the hosted backend and production booking/payment flow are not deployed or verified.
 
 ## Education
 
